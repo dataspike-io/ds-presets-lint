@@ -21,6 +21,8 @@ const config = {
         'media-query-no-invalid': null,
         // Nested component styles do not follow a global cascade order.
         'no-descending-specificity': null,
+        // postcss-styled-syntax counts blank lines inside ${...} as CSS whitespace, so --fix strips them from JS.
+        'declaration-empty-line-before': null,
     },
 };
 
