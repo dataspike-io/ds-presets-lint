@@ -2,9 +2,9 @@
 // Note: to make this work though, we had to use an any. This
 // can be worked out by using a generic interface.
 
-interface CacheHostGeneric<ContentType> {
+type CacheHostGeneric<ContentType> = {
     save: (a: ContentType) => void;
-}
+};
 
 // Now when the CacheHostGeneric is used, you need to tell
 // it what ContentType is.
